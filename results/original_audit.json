@@ -1,0 +1,125 @@
+{
+  "coverage": {
+    "filings": 1305236,
+    "filings_unique_cik": 45813,
+    "filings_mapped_by_ticker": 416602,
+    "filings_with_ticker_unique_cik": 5124,
+    "filings_distinct_ticker": 6435,
+    "snapshot_sec_cik": 7959,
+    "snapshot_sec_tickers": 10218,
+    "snapshot_price_columns": 1055,
+    "priced_tickers_pass_60_full_period_returns": 766,
+    "filing_price_factor_rows": 63269,
+    "filing_price_factor_tickers": 766,
+    "filing_price_factor_cik": 736,
+    "filing_price_factor_security_months": 60166,
+    "security_months_with_multiple_rows": 2227,
+    "max_rows_in_one_security_month": 20,
+    "extra_filing_rows": 3103,
+    "portfolio_months": 232,
+    "portfolio_first_formation_month": "1996-12",
+    "portfolio_last_formation_month": "2024-10",
+    "portfolio_missing_calendar_months": 103,
+    "portfolio_risk_on_months": 146,
+    "portfolio_risk_off_months": 86
+  },
+  "joined_rows_original_forward_horizon": {
+    "nonmissing": 57487,
+    "same_month": 2628,
+    "next_calendar_month": 3316,
+    "more_than_one_month": 51543,
+    "max_month_gap": 222
+  },
+  "deduped_nonmissing_original_forward_horizon": {
+    "nonmissing": 54879,
+    "same_month": 1936,
+    "next_calendar_month": 2920,
+    "more_than_one_month": 50023,
+    "max_month_gap": 222
+  },
+  "selected_risk_on_holdings_original_forward_horizon": {
+    "nonmissing": 8426,
+    "same_month": 246,
+    "next_calendar_month": 382,
+    "more_than_one_month": 7798,
+    "max_month_gap": 196
+  },
+  "selected_risk_on_holdings_original_return": {
+    "rows": 8426,
+    "nonmissing": 8426,
+    "nonfinite": 0,
+    "greater_than_100_percent": 73,
+    "greater_than_500_percent": 3,
+    "less_than_negative_100_percent": 0,
+    "negative_100_percent": 0,
+    "p001": -0.745612404928651,
+    "p999": 2.5194377493480196,
+    "minimum": -0.8762376225937722,
+    "maximum": 199.13207757003713
+  },
+  "price_panel_monthly_returns": {
+    "rows": 294144,
+    "nonmissing": 183345,
+    "nonfinite": 0,
+    "greater_than_100_percent": 1393,
+    "greater_than_500_percent": 199,
+    "less_than_negative_100_percent": 0,
+    "negative_100_percent": 0,
+    "p001": -0.8399999967078123,
+    "p999": 5.375747183987208,
+    "minimum": -0.9998800000150359,
+    "maximum": 18213.23066850059
+  },
+  "joined_original_forward_returns": {
+    "rows": 63269,
+    "nonmissing": 57487,
+    "nonfinite": 0,
+    "greater_than_100_percent": 443,
+    "greater_than_500_percent": 56,
+    "less_than_negative_100_percent": 0,
+    "negative_100_percent": 0,
+    "p001": -0.7698122158737962,
+    "p999": 4.624999974609375,
+    "minimum": -0.9998800000150359,
+    "maximum": 199.13207757003713
+  },
+  "aggregated_sent_raw": {
+    "missing": 150,
+    "infinite": 250,
+    "no_uncertainty": 400
+  },
+  "portfolio_metrics": {
+    "R_bench": {
+      "original_cagr": 0.471646358106693,
+      "arithmetic_annualized_mean": 1.723617087905311,
+      "annualized_volatility": 6.442271225114727,
+      "original_raw_sharpe": 0.26754804752490313,
+      "excess_sharpe_original_rf_labels": 0.2644121007990128,
+      "worst_month": -0.2561971014045128,
+      "best_month": 28.311732458458657,
+      "max_drawdown_with_starting_value": -0.3774250854236204
+    },
+    "R_tilt": {
+      "original_cagr": 0.059487471714222195,
+      "arithmetic_annualized_mean": 0.18498601605212195,
+      "annualized_volatility": 0.5048239350582129,
+      "original_raw_sharpe": 0.3664366984318812,
+      "excess_sharpe_original_rf_labels": 0.32586498134308733,
+      "worst_month": -0.5470702346991346,
+      "best_month": 1.0488066042744846,
+      "max_drawdown_with_starting_value": -0.7208367538740759
+    }
+  },
+  "portfolio_tilt_minus_bench": {
+    "arithmetic_annualized_mean": -1.5386310718531888,
+    "correlation": -0.10915337733059867
+  },
+  "largest_benchmark_month_detail": {
+    "formation_label": "2006-09",
+    "top_weighted_contribution": 28.447439652862446,
+    "weight": 0.14285714285714285,
+    "single_stock_return": 199.13207757003713,
+    "actual_return_month": "2006-09",
+    "contribution_as_percent_of_month": 100.47933200344737
+  }
+}

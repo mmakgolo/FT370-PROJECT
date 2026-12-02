@@ -1,0 +1,22 @@
+{
+  "method": "Exact normalized issuer name across dated SEC filings and CRSP PERMCO history",
+  "filing_rows_loaded": 1305236,
+  "deduplicated_filing_name_rows": 1224508,
+  "distinct_filings": 1224508,
+  "filing_names_rejected": 33523,
+  "crsp_security_history_rows": 73496,
+  "crsp_issuers": 16879,
+  "crsp_securities": 17281,
+  "crsp_unambiguous_name_spells": 21981,
+  "crsp_name_collision_periods": 17,
+  "distinct_matched_filings_before_conflict_filter": 466019,
+  "distinct_ciks_with_match_before_conflict_filter": 13389,
+  "conflicted_permcos": 267,
+  "conflicted_ciks": 7,
+  "conflicted_permnos": 0,
+  "issuer_links_after_conflict_filter": 15385,
+  "linked_permcos": 12617,
+  "linked_ciks": 12708,
+  "linked_permnos": 12871,
+  "dated_security_link_rows": 15564
+}

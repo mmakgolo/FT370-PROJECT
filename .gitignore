@@ -7,3 +7,4 @@ __pycache__/
 /ROBINHOOD/
 /*.csv
 /*.parquet
+wrds_*.csv.gz
